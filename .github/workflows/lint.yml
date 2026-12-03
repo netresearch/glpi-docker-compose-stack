@@ -65,7 +65,7 @@ permissions:
 jobs:
   container-lint:
     # hadolint (always) + shellcheck (because shell-scandirs is set).
-    uses: netresearch/.github/.github/workflows/lint-container.yml@main
+    uses: lufox-digital/.github/.github/workflows/lint-container.yml@main
     permissions:
       contents: read
     with:
@@ -78,7 +78,7 @@ jobs:
     # resolves — the same contract the former inline compose-validate job had.
     # GLPI's only .env secrets are the DB passwords; its crypt key is minted on
     # first boot inside the glpi-config volume.
-    uses: netresearch/.github/.github/workflows/lint-compose.yml@main
+    uses: lufox-digital/.github/.github/workflows/lint-compose.yml@main
     permissions:
       contents: read
     with:
@@ -166,7 +166,7 @@ jobs:
   betterleaks:
     # Secret scanning over full git history (betterleaks), SARIF -> code
     # scanning. The leaf skips merge_group + dependabot internally.
-    uses: netresearch/.github/.github/workflows/betterleaks.yml@main
+    uses: lufox-digital/.github/.github/workflows/betterleaks.yml@main
     permissions:
       contents: read
       security-events: write
@@ -174,7 +174,7 @@ jobs:
   dependency-review:
     # Reviews the dependency diff on pull requests. The leaf gates itself on
     # github.event_name == 'pull_request', so it no-ops on push.
-    uses: netresearch/.github/.github/workflows/dependency-review.yml@main
+    uses: lufox-digital/.github/.github/workflows/dependency-review.yml@main
     permissions:
       contents: read
       pull-requests: write

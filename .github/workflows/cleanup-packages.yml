@@ -43,7 +43,7 @@ jobs:
     name: prune untagged versions
     permissions:
       packages: write
-    uses: netresearch/.github/.github/workflows/ghcr-retention.yml@main
+    uses: lufox-digital/.github/.github/workflows/ghcr-retention.yml@main
     with:
       package-name: glpi-php-fpm
       # This image has NO edge channel and its release tags carry no 'v'

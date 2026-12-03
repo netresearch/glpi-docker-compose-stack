@@ -105,16 +105,16 @@ flowchart LR
 
 ```bash
 # Verify the keyless signature
-cosign verify ghcr.io/netresearch/glpi-php-fpm:latest \
-  --certificate-identity-regexp "https://github.com/netresearch/glpi-docker-compose-stack" \
+cosign verify ghcr.io/lufox-digital/glpi-php-fpm:latest \
+  --certificate-identity-regexp "https://github.com/(netresearch|lufox-digital)/glpi-docker-compose-stack" \
   --certificate-oidc-issuer "https://token.actions.githubusercontent.com"
 
 # Verify SLSA build provenance
-gh attestation verify oci://ghcr.io/netresearch/glpi-php-fpm:latest \
-  --repo netresearch/glpi-docker-compose-stack
+gh attestation verify oci://ghcr.io/lufox-digital/glpi-php-fpm:latest \
+  --repo lufox-digital/glpi-docker-compose-stack
 
 # Download the SBOM
-cosign download sbom ghcr.io/netresearch/glpi-php-fpm:latest > sbom.spdx.json
+cosign download sbom ghcr.io/lufox-digital/glpi-php-fpm:latest > sbom.spdx.json
 ```
 
 ## Security Contact

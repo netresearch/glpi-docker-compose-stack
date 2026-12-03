@@ -3,7 +3,7 @@
 
 # glpi-docker-compose-stack
 
-An opinionated, production-grade Docker Compose stack for **[GLPI](https://glpi-project.org) 11**, built around a hardened, single-purpose **php-fpm image** (published to `ghcr.io/netresearch/glpi-php-fpm`) with nginx, MariaDB, Valkey, a cron scheduler and nightly backups — wired together with the security and supply-chain rigor you'd want for an IT asset-management system that holds your whole estate.
+An opinionated, production-grade Docker Compose stack for **[GLPI](https://glpi-project.org) 11**, built around a hardened, single-purpose **php-fpm image** (published to `ghcr.io/lufox-digital/glpi-php-fpm`) with nginx, MariaDB, Valkey, a cron scheduler and nightly backups — wired together with the security and supply-chain rigor you'd want for an IT asset-management system that holds your whole estate.
 
 Sibling of [`netresearch/snipe-it-docker-compose-stack`](https://github.com/netresearch/snipe-it-docker-compose-stack) and [`netresearch/phpbu-docker`](https://github.com/netresearch/phpbu-docker); same house style, GLPI internals.
 
@@ -56,11 +56,11 @@ flowchart TB
 | `db` | `mariadb:11` | GLPI database, `ROW` binlog + durable fsync (PITR-ready) |
 | `valkey` | `valkey:9-alpine` | GLPI core cache (RESP/redis-compatible), AOF persistence |
 | `app-assets` | this image | one-shot: syncs `public/` into a volume nginx serves |
-| `app` | `ghcr.io/netresearch/glpi-php-fpm` | GLPI on php-fpm, socket-only, non-root |
+| `app` | `ghcr.io/lufox-digital/glpi-php-fpm` | GLPI on php-fpm, socket-only, non-root |
 | `web` | `nginx:alpine` | serves `public/` + FastCGI to `app`, CSP/security headers |
-| `scheduler` | `ghcr.io/netresearch/ofelia` | runs GLPI `front/cron.php` (2 min) + phpbu (nightly) |
+| `scheduler` | `ghcr.io/lufox-digital/ofelia` | runs GLPI `front/cron.php` (2 min) + phpbu (nightly) |
 | `docker-socket-proxy` | `ghcr.io/tecnativa/docker-socket-proxy` | the only path `scheduler` has to the Docker API — scoped to `CONTAINERS`/`EXEC`/`POST`, no raw socket in `scheduler` |
-| `backup` _(opt-in: `--profile backup`)_ | `ghcr.io/netresearch/phpbu-docker` | nightly DB dump + `files/` + **config (crypt key)** archive |
+| `backup` _(opt-in: `--profile backup`)_ | `ghcr.io/lufox-digital/phpbu-docker` | nightly DB dump + `files/` + **config (crypt key)** archive |
 
 ## Quickstart
 
@@ -172,17 +172,17 @@ cgi-fcgi `/ping` healthcheck.
 
 ```bash
 # Run a one-off console command against the published image:
-docker run --rm ghcr.io/netresearch/glpi-php-fpm:latest \
+docker run --rm ghcr.io/lufox-digital/glpi-php-fpm:latest \
   php /var/www/glpi/bin/console --version
 ```
 
 Verify provenance and signatures:
 
 ```bash
-gh attestation verify oci://ghcr.io/netresearch/glpi-php-fpm:12.0.0 \
-  --owner netresearch
-cosign verify ghcr.io/netresearch/glpi-php-fpm:12.0.0 \
-  --certificate-identity-regexp 'https://github.com/netresearch/glpi-docker-compose-stack/.*' \
+gh attestation verify oci://ghcr.io/lufox-digital/glpi-php-fpm:12.0.0 \
+  --owner lufox-digital
+cosign verify ghcr.io/lufox-digital/glpi-php-fpm:12.0.0 \
+  --certificate-identity-regexp 'https://github.com/(netresearch|lufox-digital)/glpi-docker-compose-stack/.*' \
   --certificate-oidc-issuer https://token.actions.githubusercontent.com
 ```
 

@@ -26,13 +26,13 @@
 # ── Variables (override via env or --set) ────────────────────────────────────
 
 # Container registry. Combined with REPO to form the full image reference
-# ghcr.io/netresearch/glpi-php-fpm.
+# ghcr.io/lufox-digital/glpi-php-fpm.
 variable "REGISTRY" {
   default = "ghcr.io"
 }
 
 # Image repository (owner/name), WITHOUT the registry host. Full published
-# reference is "${REGISTRY}/${REPO}" = ghcr.io/netresearch/glpi-php-fpm.
+# reference is "${REGISTRY}/${REPO}" = ghcr.io/lufox-digital/glpi-php-fpm.
 variable "REPO" {
   default = "netresearch/glpi-php-fpm"
 }
