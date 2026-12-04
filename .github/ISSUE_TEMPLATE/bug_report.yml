@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: CC-BY-SA-4.0
-# Copyright (c) 2026 Netresearch DTT GmbH
+# Copyright (c) 2026 Lufox Digital GmbH
 ---
 name: Bug Report
 description: Report a bug or unexpected behavior in the GLPI Docker Compose stack
@@ -15,13 +15,13 @@ body:
         Before submitting, please:
 
         - Check the
-          [day-2 ops runbook](https://github.com/netresearch/glpi-docker-compose-stack/blob/main/docs/runbook-day2-ops.md)
+          [day-2 ops runbook](https://github.com/lufox-digital/glpi-docker-compose-stack/blob/main/docs/runbook-day2-ops.md)
           and the
-          [restore runbook](https://github.com/netresearch/glpi-docker-compose-stack/blob/main/docs/runbook-restore.md).
-        - Search [existing issues](https://github.com/netresearch/glpi-docker-compose-stack/issues?q=is%3Aissue) to avoid duplicates.
+          [restore runbook](https://github.com/lufox-digital/glpi-docker-compose-stack/blob/main/docs/runbook-restore.md).
+        - Search [existing issues](https://github.com/lufox-digital/glpi-docker-compose-stack/issues?q=is%3Aissue) to avoid duplicates.
         - For suspected **security vulnerabilities**, do NOT open a public issue.
           Use the
-          [private security advisory](https://github.com/netresearch/glpi-docker-compose-stack/security/advisories/new)
+          [private security advisory](https://github.com/lufox-digital/glpi-docker-compose-stack/security/advisories/new)
           instead.
 
   - type: textarea

@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
-<!-- Copyright (c) 2026 Netresearch DTT GmbH -->
+<!-- Copyright (c) 2026 Lufox Digital GmbH -->
 
 # Runbook — Day-2 operations
 
@@ -351,7 +351,7 @@ docker compose up -d
 docker compose logs -f --tail=50 app
 ```
 
-Then file a bug against `netresearch/glpi-docker-compose-stack`.
+Then file a bug against `lufox-digital/glpi-docker-compose-stack`.
 
 ## Maintenance windows
 

@@ -1,11 +1,11 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
-<!-- Copyright (c) 2026 Netresearch DTT GmbH -->
+<!-- Copyright (c) 2026 Lufox Digital GmbH -->
 
 # glpi-docker-compose-stack
 
 An opinionated, production-grade Docker Compose stack for **[GLPI](https://glpi-project.org) 11**, built around a hardened, single-purpose **php-fpm image** (published to `ghcr.io/netresearch/glpi-php-fpm`) with nginx, MariaDB, Valkey, a cron scheduler and nightly backups — wired together with the security and supply-chain rigor you'd want for an IT asset-management system that holds your whole estate.
 
-Sibling of [`netresearch/snipe-it-docker-compose-stack`](https://github.com/netresearch/snipe-it-docker-compose-stack) and [`netresearch/phpbu-docker`](https://github.com/netresearch/phpbu-docker); same house style, GLPI internals.
+Sibling of [`lufox-digital/snipe-it-docker-compose-stack`](https://github.com/lufox-digital/snipe-it-docker-compose-stack) and [`lufox-digital/phpbu-docker`](https://github.com/lufox-digital/phpbu-docker); same house style, GLPI internals.
 
 > **Not affiliated with the GLPI project / Teclib'.** This packages upstream GLPI (GPL-3.0-or-later); the stack tooling here is MIT, the docs CC-BY-SA-4.0.
 
@@ -65,7 +65,7 @@ flowchart TB
 ## Quickstart
 
 ```bash
-git clone https://github.com/netresearch/glpi-docker-compose-stack
+git clone https://github.com/lufox-digital/glpi-docker-compose-stack
 cd glpi-docker-compose-stack
 
 make init          # writes .env with random DB passwords (idempotent)

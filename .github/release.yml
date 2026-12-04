@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 Netresearch DTT GmbH
+# Copyright (c) 2026 Lufox Digital GmbH
 #
 # Auto-generated release-notes configuration. Consumed by
 # `generate_release_notes: true` in .github/workflows/release.yml and by the

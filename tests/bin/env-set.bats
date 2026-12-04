@@ -1,6 +1,6 @@
 #!/usr/bin/env bats
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 Netresearch DTT GmbH
+# Copyright (c) 2026 Lufox Digital GmbH
 #
 # Regression tests for bin/env-set.sh — the idempotent .env mutator.
 # Each test gets a fresh fake repo root in $BATS_TEST_TMPDIR (see

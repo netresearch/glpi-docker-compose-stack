@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
-<!-- Copyright (c) 2026 Netresearch DTT GmbH -->
+<!-- Copyright (c) 2026 Lufox Digital GmbH -->
 
 # Contributing to glpi-docker-compose-stack
 
@@ -19,7 +19,7 @@ stack: a single-purpose `glpi-php-fpm` image plus the surrounding services
 ### Quick start
 
 ```bash
-git clone https://github.com/netresearch/glpi-docker-compose-stack.git
+git clone https://github.com/lufox-digital/glpi-docker-compose-stack.git
 cd glpi-docker-compose-stack
 
 make init     # bootstrap .env (random DB passwords, idempotent)
@@ -160,13 +160,13 @@ categorized notes.
   targets grouped and documented.
 - **Shell** — `set -euo pipefail`; keep it shellcheck-clean.
 - **GitHub Actions** — pin third-party actions by commit SHA with a trailing
-  `# vX.Y.Z` comment; reference `netresearch/.github` reusable workflows at
+  `# vX.Y.Z` comment; reference `lufox-digital/.github` reusable workflows at
   `@main` (never SHA-pinned).
 
 ## Getting Help
 
-- **Issues**: <https://github.com/netresearch/glpi-docker-compose-stack/issues>
-- **Security**: <https://github.com/netresearch/glpi-docker-compose-stack/security/advisories/new>
+- **Issues**: <https://github.com/lufox-digital/glpi-docker-compose-stack/issues>
+- **Security**: <https://github.com/lufox-digital/glpi-docker-compose-stack/security/advisories/new>
 
 ## License
 

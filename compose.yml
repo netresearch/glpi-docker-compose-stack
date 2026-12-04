@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 Netresearch DTT GmbH
+# Copyright (c) 2026 Lufox Digital GmbH
 
 # compose.yml — production GLPI stack
 #
@@ -10,7 +10,7 @@
 #                 volume so nginx can serve them
 #   app         — our php-fpm image (GLPI code, no nginx)
 #   web         — nginx:alpine, serves public/ statics + fastcgi -> app socket
-#   scheduler   — ofelia (Netresearch's fork), label-driven cron for GLPI's
+#   scheduler   — ofelia (Lufox's fork), label-driven cron for GLPI's
 #                 front/cron.php (every 2 min) and phpbu (nightly)
 #   backup      — phpbu-docker, nightly DB dump + files/config archives
 #                 (opt-in: `--profile backup`)
@@ -343,7 +343,7 @@ services:
       - glpi
 
   # ---------------------------------------------------------------------
-  # Scheduler — ofelia (Netresearch's fork) drives GLPI's front/cron.php AND
+  # Scheduler — ofelia (Lufox's fork) drives GLPI's front/cron.php AND
   # the nightly phpbu backup via labels on the target services. Mounts the
   # host docker socket read-only so it can `docker exec`.
   # ---------------------------------------------------------------------
@@ -402,7 +402,7 @@ services:
       - glpi
 
   # ---------------------------------------------------------------------
-  # Backup — phpbu (Netresearch's hardened image) dumps the DB and archives
+  # Backup — phpbu (Lufox's hardened image) dumps the DB and archives
   # the GLPI files/ tree AND the config dir (which holds glpicrypt.key — back
   # it up or encrypted DB fields become unrecoverable). Idles between runs;
   # ofelia execs phpbu via the labels below.

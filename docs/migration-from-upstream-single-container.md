@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
-<!-- Copyright (c) 2026 Netresearch DTT GmbH -->
+<!-- Copyright (c) 2026 Lufox Digital GmbH -->
 
 # Migration: from the official `glpi/glpi` single-container image to this stack
 
@@ -126,7 +126,7 @@ discover an empty dump on the far side of downtime.
 ## Stand up the new stack (stopped)
 
 ```bash
-git clone https://github.com/netresearch/glpi-docker-compose-stack.git "$DEPLOY_DIR"
+git clone https://github.com/lufox-digital/glpi-docker-compose-stack.git "$DEPLOY_DIR"
 cd "$DEPLOY_DIR"
 make init          # generates .env with fresh random DB passwords
 ```
