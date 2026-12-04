@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
-<!-- Copyright (c) 2026 Netresearch DTT GmbH -->
+<!-- Copyright (c) 2026 Lufox Digital GmbH -->
 
 ## Title / Summary
 

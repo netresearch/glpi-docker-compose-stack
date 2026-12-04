@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1.28
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 Netresearch DTT GmbH
+# Copyright (c) 2026 Lufox Digital GmbH
 
 # GLPI php-fpm image — only PHP + the GLPI application code.
 # Web serving (nginx), scheduling (ofelia), and DB (mariadb) live in
@@ -81,10 +81,10 @@ ARG VCS_REF
 
 LABEL org.opencontainers.image.title="glpi-php-fpm" \
       org.opencontainers.image.description="GLPI ${GLPI_VERSION} on PHP ${PHP_VERSION} / Alpine — php-fpm only (use with glpi-docker-compose-stack)" \
-      org.opencontainers.image.url="https://github.com/netresearch/glpi-docker-compose-stack" \
-      org.opencontainers.image.source="https://github.com/netresearch/glpi-docker-compose-stack" \
-      org.opencontainers.image.documentation="https://github.com/netresearch/glpi-docker-compose-stack#readme" \
-      org.opencontainers.image.vendor="Netresearch DTT GmbH" \
+      org.opencontainers.image.url="https://github.com/lufox-digital/glpi-docker-compose-stack" \
+      org.opencontainers.image.source="https://github.com/lufox-digital/glpi-docker-compose-stack" \
+      org.opencontainers.image.documentation="https://github.com/lufox-digital/glpi-docker-compose-stack#readme" \
+      org.opencontainers.image.vendor="Lufox Digital GmbH" \
       org.opencontainers.image.licenses="GPL-3.0-or-later" \
       org.opencontainers.image.version="${GLPI_VERSION}" \
       org.opencontainers.image.created="${BUILD_DATE}" \

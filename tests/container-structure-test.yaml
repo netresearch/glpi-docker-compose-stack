@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 Netresearch DTT GmbH
+# Copyright (c) 2026 Lufox Digital GmbH
 #
 # container-structure-test surface tests for the glpi-php-fpm image.
 #
@@ -168,8 +168,8 @@ metadataTest:
     - key: org.opencontainers.image.title
       value: glpi-php-fpm
     - key: org.opencontainers.image.vendor
-      value: Netresearch DTT GmbH
+      value: Lufox Digital GmbH
     - key: org.opencontainers.image.licenses
       value: GPL-3.0-or-later
     - key: org.opencontainers.image.source
-      value: https://github.com/netresearch/glpi-docker-compose-stack
+      value: https://github.com/lufox-digital/glpi-docker-compose-stack

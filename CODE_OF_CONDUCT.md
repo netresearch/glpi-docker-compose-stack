@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
-<!-- Copyright (c) 2026 Netresearch DTT GmbH -->
+<!-- Copyright (c) 2026 Lufox Digital GmbH -->
 
 # Contributor Covenant Code of Conduct
 
@@ -46,7 +46,7 @@ an individual is officially representing the community in public spaces.
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may be
 reported to the community leaders responsible for enforcement at
-opensource@netresearch.de.
+opensource@lufox.de.
 
 All complaints will be reviewed and investigated promptly and fairly.
 

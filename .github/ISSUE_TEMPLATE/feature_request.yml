@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: CC-BY-SA-4.0
-# Copyright (c) 2026 Netresearch DTT GmbH
+# Copyright (c) 2026 Lufox Digital GmbH
 ---
 name: Feature Request
 description: Suggest an enhancement to the GLPI Docker Compose stack
@@ -53,7 +53,7 @@ body:
           required: true
         - label: I have considered whether this could live in a documented `compose.override.yml` pattern instead of being merged upstream.
           required: true
-        - label: This is not a security vulnerability (those go through [private security advisories](https://github.com/netresearch/glpi-docker-compose-stack/security/advisories/new)).
+        - label: This is not a security vulnerability (those go through [private security advisories](https://github.com/lufox-digital/glpi-docker-compose-stack/security/advisories/new)).
           required: true
 
   - type: textarea

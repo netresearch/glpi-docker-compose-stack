@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
-<!-- Copyright (c) 2026 Netresearch DTT GmbH -->
+<!-- Copyright (c) 2026 Lufox Digital GmbH -->
 
 # Security Policy
 
@@ -23,7 +23,7 @@ the Compose stack, please report it responsibly.
 
 1. **Do NOT** open a public GitHub issue for a security vulnerability.
 2. Report privately via
-   [GitHub Security Advisories](https://github.com/netresearch/glpi-docker-compose-stack/security/advisories/new).
+   [GitHub Security Advisories](https://github.com/lufox-digital/glpi-docker-compose-stack/security/advisories/new).
 3. Include as much detail as you can:
    - Description of the vulnerability
    - Steps to reproduce
@@ -132,6 +132,6 @@ TZ=UTC gh attestation verify oci://ghcr.io/netresearch/glpi-php-fpm:latest \
 ## Security Contact
 
 Report vulnerabilities via
-[GitHub Security Advisories](https://github.com/netresearch/glpi-docker-compose-stack/security/advisories/new).
+[GitHub Security Advisories](https://github.com/lufox-digital/glpi-docker-compose-stack/security/advisories/new).
 For organization-wide disclosure process, see the
-[Netresearch org security policy](https://github.com/netresearch/.github/blob/main/SECURITY.md).
+[Lufox org security policy](https://github.com/lufox-digital/.github/blob/main/SECURITY.md).

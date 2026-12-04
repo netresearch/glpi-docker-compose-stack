@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 Netresearch DTT GmbH
+# Copyright (c) 2026 Lufox Digital GmbH
 #
 # Reusable workflow: build the GLPI image for both arches and merge them into
 # one multi-arch manifest list, with SLSA provenance, an in-image SBOM, and

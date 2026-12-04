@@ -1,6 +1,6 @@
 #!/usr/bin/env bats
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 Netresearch DTT GmbH
+# Copyright (c) 2026 Lufox Digital GmbH
 #
 # Regression tests for bin/compose-file.sh — the COMPOSE_FILE overlay
 # manager. Each test gets a fresh fake repo root in $BATS_TEST_TMPDIR
