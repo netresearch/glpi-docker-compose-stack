@@ -179,7 +179,7 @@ services:
   # read-only. Runs once on every `up`; idempotent.
   # ---------------------------------------------------------------------
   app-assets:
-    image: ghcr.io/lufox-digital/glpi-php-fpm:${GLPI_IMAGE_TAG:-latest}
+    image: ghcr.io/netresearch/glpi-php-fpm:${GLPI_IMAGE_TAG:-latest}
     restart: "no"
     mem_limit: 128m
     cpus: 0.25
@@ -221,7 +221,7 @@ services:
   # mounted off the read-only code root.
   # ---------------------------------------------------------------------
   app:
-    image: ghcr.io/lufox-digital/glpi-php-fpm:${GLPI_IMAGE_TAG:-latest}
+    image: ghcr.io/netresearch/glpi-php-fpm:${GLPI_IMAGE_TAG:-latest}
     restart: unless-stopped
     mem_limit: 1.5g
     cpus: 2.0
@@ -379,7 +379,7 @@ services:
       - glpi
 
   scheduler:
-    image: ghcr.io/lufox-digital/ofelia:latest@sha256:dfd7d66517024b8237f13bd3e69b13a4ee9f3d779557efdbe88119eb567b3569
+    image: ghcr.io/netresearch/ofelia:latest@sha256:dfd7d66517024b8237f13bd3e69b13a4ee9f3d779557efdbe88119eb567b3569
     restart: unless-stopped
     mem_limit: 64m
     cpus: 0.25
@@ -418,7 +418,7 @@ services:
   # ---------------------------------------------------------------------
   backup:
     profiles: ["backup"]
-    image: ghcr.io/lufox-digital/phpbu-docker:6
+    image: ghcr.io/netresearch/phpbu-docker:6
     restart: unless-stopped
     mem_limit: 256m
     cpus: 0.5

@@ -109,7 +109,7 @@ jobs:
 
         ```bash
         cosign verify ghcr.io/lufox-digital/glpi-php-fpm:${{ needs.version.outputs.version }} \
-          --certificate-identity-regexp "https://github.com/(netresearch|lufox-digital)/glpi-docker-compose-stack" \
+          --certificate-identity-regexp "https://github.com/lufox-digital/glpi-docker-compose-stack" \
           --certificate-oidc-issuer "https://token.actions.githubusercontent.com"
         ```
 

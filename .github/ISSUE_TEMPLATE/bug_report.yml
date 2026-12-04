@@ -37,7 +37,7 @@ body:
     id: image-tag
     attributes:
       label: Image tag / variant
-      description: Which image variant of `ghcr.io/lufox-digital/glpi-php-fpm` (or the local build) are you running?
+      description: Which image variant of `ghcr.io/netresearch/glpi-php-fpm` (or the local build) are you running?
       options:
         - "latest (floating, rebuilt daily)"
         - "12 (floating major)"

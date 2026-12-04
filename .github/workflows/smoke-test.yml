@@ -78,7 +78,7 @@ jobs:
           echo "resolved GLPI $VERSION  sha256=${SHA:0:16}…"
 
       - name: Build glpi-php-fpm:smoke (amd64) and load into docker
-        # compose.yml references ghcr.io/lufox-digital/glpi-php-fpm:${GLPI_IMAGE_TAG},
+        # compose.yml references ghcr.io/netresearch/glpi-php-fpm:${GLPI_IMAGE_TAG},
         # so tag the local build :smoke and set GLPI_IMAGE_TAG=smoke in .env
         # below — compose then resolves the locally-loaded image instead of
         # pulling from the registry. No build secret: the GLPI image is built
@@ -90,7 +90,7 @@ jobs:
           target: runtime
           platforms: linux/amd64
           load: true
-          tags: ghcr.io/lufox-digital/glpi-php-fpm:smoke
+          tags: ghcr.io/netresearch/glpi-php-fpm:smoke
           build-args: |
             GLPI_VERSION=${{ steps.glpi.outputs.version }}
             GLPI_SHA256=${{ steps.glpi.outputs.sha256 }}

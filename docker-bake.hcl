@@ -34,7 +34,7 @@ variable "REGISTRY" {
 # Image repository (owner/name), WITHOUT the registry host. Full published
 # reference is "${REGISTRY}/${REPO}" = ghcr.io/lufox-digital/glpi-php-fpm.
 variable "REPO" {
-  default = "netresearch/glpi-php-fpm"
+  default = "lufox-digital/glpi-php-fpm"
 }
 
 # GLPI release bundled into the image — keep in sync with .glpi-version.
