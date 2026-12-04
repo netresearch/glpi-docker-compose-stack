@@ -58,7 +58,7 @@ jobs:
   # The GLPI tarball sha256 is resolved in pre-build-command and pins the build.
   build:
     needs: version
-    uses: netresearch/.github/.github/workflows/build-container-bake.yml@main
+    uses: lufox-digital/.github/.github/workflows/build-container-bake.yml@main
     permissions:
       contents: read
       packages: write
@@ -89,7 +89,7 @@ jobs:
 
   release:
     needs: [version, build]
-    uses: netresearch/.github/.github/workflows/gh-release-image.yml@main
+    uses: lufox-digital/.github/.github/workflows/gh-release-image.yml@main
     permissions:
       contents: write
     with:
@@ -99,7 +99,7 @@ jobs:
         ## Container image
 
         ```bash
-        docker pull ghcr.io/netresearch/glpi-php-fpm:${{ needs.version.outputs.version }}
+        docker pull ghcr.io/lufox-digital/glpi-php-fpm:${{ needs.version.outputs.version }}
         ```
 
         Tags published: `${{ needs.version.outputs.version }}`, `<major.minor>`,
@@ -108,15 +108,15 @@ jobs:
         ## Verify the signature
 
         ```bash
-        cosign verify ghcr.io/netresearch/glpi-php-fpm:${{ needs.version.outputs.version }} \
-          --certificate-identity-regexp "https://github.com/netresearch/glpi-docker-compose-stack" \
+        cosign verify ghcr.io/lufox-digital/glpi-php-fpm:${{ needs.version.outputs.version }} \
+          --certificate-identity-regexp "https://github.com/lufox-digital/glpi-docker-compose-stack" \
           --certificate-oidc-issuer "https://token.actions.githubusercontent.com"
         ```
 
         ## SBOM
 
         ```bash
-        cosign download sbom ghcr.io/netresearch/glpi-php-fpm:${{ needs.version.outputs.version }}
+        cosign download sbom ghcr.io/lufox-digital/glpi-php-fpm:${{ needs.version.outputs.version }}
         ```
 
         ---

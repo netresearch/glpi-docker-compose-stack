@@ -180,11 +180,23 @@ Verify provenance and signatures:
 
 ```bash
 gh attestation verify oci://ghcr.io/netresearch/glpi-php-fpm:12.0.0 \
-  --owner netresearch
+  --owner lufox-digital
 cosign verify ghcr.io/netresearch/glpi-php-fpm:12.0.0 \
-  --certificate-identity-regexp 'https://github.com/netresearch/glpi-docker-compose-stack/.*' \
+  --certificate-identity-regexp 'https://github.com/lufox-digital/glpi-docker-compose-stack/.*' \
   --certificate-oidc-issuer https://token.actions.githubusercontent.com
 ```
+
+Releases and images published before the organisation rename (2026-12-04) are signed with the old identity `https://github.com/netresearch/…`, so the commands above reject them; this includes the images still served from `ghcr.io/netresearch/` until GitHub has moved the packages. Do not widen the patterns to the old name: `netresearch` now belongs to another organisation. Verify such an artifact against the immutable ID of our organisation (`151247`) and a signing time before the rename instead (tested on 2026-12-04 with gh 2.106.0 on an image signed on 2026-11-16):
+
+```bash
+gh attestation download oci://ghcr.io/netresearch/glpi-php-fpm:12.0.0 --owner lufox-digital
+TZ=UTC gh attestation verify oci://ghcr.io/netresearch/glpi-php-fpm:12.0.0 \
+  --bundle sha256:<digest>.jsonl --owner netresearch --format json \
+  | jq -e 'all(.[]; .verificationResult.signature.certificate.sourceRepositoryOwnerIdentifier == "151247"
+      and (.verificationResult.verifiedTimestamps | length > 0 and all(.[]; .timestamp < "2026-12-04T07:05:24Z")))'
+```
+
+`--bundle` keeps the check offline; the owner ID and the transparency-log time rule out a signature made by the new owner of the old name.
 
 ## Security posture
 

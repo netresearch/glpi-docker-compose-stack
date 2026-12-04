@@ -6,20 +6,20 @@
 # Reference: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-security/customizing-your-repository/about-code-owners
 
 # Default owners for everything in the repo
-* @netresearch/devops
+* @lufox-digital/devops
 
 # Documentation
-*.md             @netresearch/devops
-docs/            @netresearch/devops
-README.md        @netresearch/devops
-CHANGELOG.md     @netresearch/devops
+*.md             @lufox-digital/devops
+docs/            @lufox-digital/devops
+README.md        @lufox-digital/devops
+CHANGELOG.md     @lufox-digital/devops
 
 # Security-sensitive surfaces
-Dockerfile               @netresearch/devops @netresearch/security
-compose.yml              @netresearch/devops @netresearch/security
-.github/workflows/       @netresearch/devops
-.github/branch-protection.json @netresearch/devops
-config/                  @netresearch/devops @netresearch/security
-rootfs/                  @netresearch/devops @netresearch/security
-.glpi-version        @netresearch/devops
-renovate.json            @netresearch/devops
+Dockerfile               @lufox-digital/devops @lufox-digital/security
+compose.yml              @lufox-digital/devops @lufox-digital/security
+.github/workflows/       @lufox-digital/devops
+.github/branch-protection.json @lufox-digital/devops
+config/                  @lufox-digital/devops @lufox-digital/security
+rootfs/                  @lufox-digital/devops @lufox-digital/security
+.glpi-version        @lufox-digital/devops
+renovate.json            @lufox-digital/devops
